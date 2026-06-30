@@ -119,11 +119,22 @@ print_banner() {
     clear 2>/dev/null || true
     echo -e "${redColour}"
     cat <<'EOF'
-     _ _____ _____ ___   ___   _   _  ___  ____   ___ _____
-    / |___ /|___ /( _ ) / _ \ | \ | |/ _ \| __ ) / _ \_   _|
-    | | |_ \  |_ \| _ \| | | ||  \| | | | |  _ \| | | || |
-    | |___) |___) | (_) | |_| || |\  | |_| | |_) | |_| || |
-    |_|____/|____/ \___/ \___/ |_| \_|\___/|____/ \___/ |_|
+                                                                                                                                         
+                                           :                                    :           :                
+                                          t#,               L.                 t#,         t#,               
+       L         L                       ;##W.   j.         EW:        ,ft    ;##W.       ;##W.   .          
+       #K:       #K:    :;;;;;;;;;;;;;. :#L:WE   EW,        E##;       t#E   :#L:WE      :#L:WE   Ef.        
+   jt  :K#t      :K#t    jWWWWWWWW###L .KG  ,#D  E##j       E###t      t#E  .KG  ,#D    .KG  ,#D  E#Wi       
+  G#t    L#G.      L#G.          ,W#f  EE    ;#f E###D.     E#fE#f     t#E  EE    ;#f   EE    ;#f E#K#D:     
+  E#t     t#W,      t#W,        ,##f  f#.     t#iE#jG#W;    E#t D#G    t#E f#.     t#i f#.     t#iE#t,E#f.   
+  E#t  .jffD##f  .jffD##f      i##j   :#G     GK E#t t##f   E#t  f#E.  t#E :#G     GK  :#G     GK E#WEE##Wt  
+  E#t .fLLLD##L .fLLLD##L     i##t     ;#L   LW. E#t  :K#E: E#t   t#K: t#E  ;#L   LW.   ;#L   LW. E##Ei;;;;. 
+  E#t     ;W#i      ;W#i     t##t       t#f f#:  E#KDDDD###iE#t    ;#W,t#E   t#f f#:     t#f f#:  E#DWWt     
+  E#t    j#E.      j#E.     t##i         f#D#;   E#f,t#Wi,,,E#t     :K#D#E    f#D#;       f#D#;   E#t f#K;   
+  E#t  .D#f      .D#f      j##;           G#t    E#t  ;#W:  E#t      .E##E     G#t         G#t    E#Dfff##E, 
+  tf,  KW,       KW,      :##,             t     DWi   ,KK: ..         G#E      t           t     jLLLLLLLLL;
+       G.        G.       ,W,                                           fE                                   
+                          ::                                             ,                                             
 EOF
     echo -e "${endColour}"
     if [[ "$HARDMODE" == true ]]; then
@@ -134,7 +145,7 @@ EOF
     else
         echo -e "${goldColour}        ╔══════════════════════════════════════════╗${endColour}"
         echo -e "${goldColour}        ║  OFFICIAL UNLICENSED 1337 CERTIFICATION  ║${endColour}"
-        echo -e "${goldColour}        ║     ${VERSION}       ║${endColour}"
+        echo -e "${goldColour}        ║    ${VERSION}    ║${endColour}"
         echo -e "${goldColour}        ╚══════════════════════════════════════════╝${endColour}"
     fi
     echo
