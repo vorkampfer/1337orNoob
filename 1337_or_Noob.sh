@@ -90,11 +90,21 @@ random_roast() {
         "Your homelab is three Docker containers and a prayer."
         "You call nmap a 'deep scan' when you run fast mode."
         "Your keyboard has more RGB than your understanding of SELinux."
+        "You think reverse engineering is a college major."
+        "The idea of creating your prompts horrifies you more than the idea of being hacked."
+        "You would sell your grandma for a good prompt engineering bundle."
+        "You buy Arch merch but you can't find a way to install it."
+        "Your debugging methodology concists of sudo rm -rf /* and start over."
+        "Your so broke you look at wifimap every time you connect to a network."
+        "Your so lost you can't even figure out apple maps."
+        "You see yourself as an Elon Musk type personality but you can't even code your own landing page."
+        "Your subscribed to audible but you can't even read a book."
+        "To you diving intorabbit holes on TikTok offer wisdom beyond your years."
     )
     local -a hard_roasts=(
         "Your dotfiles repo has more stars than your employability."
         "You pronounce Linux 'Linix' in job interviews."
-        "Your resume says 'ethical hacker' but your browser history says 'quiz.'"
+        "Your resume says 'ethical hacker' but your browser history says 'creepy guy.'"
         "You have a HackTheBox account and zero logged hours. We checked spiritually."
         "Your password policy is 'same as username but with a 1 at the end.'"
         "You think OPSEC means using incognito mode at Starbucks."
@@ -102,6 +112,20 @@ random_roast() {
         "You brag about Arch but run Timeshift snapshots like Windows restore points."
         "Your threat model includes 'my cousin who works in IT.'"
         "You call yourself red team but your biggest exploit was guessing admin/admin."
+        "You think 'sudo bang bang' is a personality trait."
+        "You feel you have mastered SQL injection but you can't find your own API key."
+        "When you first heard of blind injection you thought it was a cure for blindness."
+        "Your grandmother is a better prompt engineer than you are."
+        "Your idea of project loops is to keep repeating the same prompt until it works."
+        "You would sell your grandmother for a bundle of sticks of RAM."
+        "You would sell your grandma for one more stick of RAM."
+        "Saying sha bang bang gets you banned from most chat rooms."
+        "You say you understand SQL but have never installed a database."
+        "You believed Mark Zuckerberg when he said he had your best interests at heart."
+        "You consider Boris Cherny a visionary when he says loops is the future of programming."
+        "You see yourself as an Elon Musk type personality but you can't even code your own landing page."
+        "You consider yourself an AI expert because you can create meme slop from a prompt."
+
     )
     if [[ "$HARDMODE" == true ]]; then
         local pick=$((RANDOM % (${#roasts[@]} + ${#hard_roasts[@]})))
@@ -119,22 +143,22 @@ print_banner() {
     clear 2>/dev/null || true
     echo -e "${redColour}"
     cat <<'EOF'
-                                                                                                                                         
-                                           :                                    :           :                
-                                          t#,               L.                 t#,         t#,               
-       L         L                       ;##W.   j.         EW:        ,ft    ;##W.       ;##W.   .          
-       #K:       #K:    :;;;;;;;;;;;;;. :#L:WE   EW,        E##;       t#E   :#L:WE      :#L:WE   Ef.        
-   jt  :K#t      :K#t    jWWWWWWWW###L .KG  ,#D  E##j       E###t      t#E  .KG  ,#D    .KG  ,#D  E#Wi       
-  G#t    L#G.      L#G.          ,W#f  EE    ;#f E###D.     E#fE#f     t#E  EE    ;#f   EE    ;#f E#K#D:     
-  E#t     t#W,      t#W,        ,##f  f#.     t#iE#jG#W;    E#t D#G    t#E f#.     t#i f#.     t#iE#t,E#f.   
-  E#t  .jffD##f  .jffD##f      i##j   :#G     GK E#t t##f   E#t  f#E.  t#E :#G     GK  :#G     GK E#WEE##Wt  
-  E#t .fLLLD##L .fLLLD##L     i##t     ;#L   LW. E#t  :K#E: E#t   t#K: t#E  ;#L   LW.   ;#L   LW. E##Ei;;;;. 
-  E#t     ;W#i      ;W#i     t##t       t#f f#:  E#KDDDD###iE#t    ;#W,t#E   t#f f#:     t#f f#:  E#DWWt     
-  E#t    j#E.      j#E.     t##i         f#D#;   E#f,t#Wi,,,E#t     :K#D#E    f#D#;       f#D#;   E#t f#K;   
-  E#t  .D#f      .D#f      j##;           G#t    E#t  ;#W:  E#t      .E##E     G#t         G#t    E#Dfff##E, 
+
+                                           :                                    :           :
+                                          t#,               L.                 t#,         t#,
+       L         L                       ;##W.   j.         EW:        ,ft    ;##W.       ;##W.   .
+       #K:       #K:    :;;;;;;;;;;;;;. :#L:WE   EW,        E##;       t#E   :#L:WE      :#L:WE   Ef.
+   jt  :K#t      :K#t    jWWWWWWWW###L .KG  ,#D  E##j       E###t      t#E  .KG  ,#D    .KG  ,#D  E#Wi
+  G#t    L#G.      L#G.          ,W#f  EE    ;#f E###D.     E#fE#f     t#E  EE    ;#f   EE    ;#f E#K#D:
+  E#t     t#W,      t#W,        ,##f  f#.     t#iE#jG#W;    E#t D#G    t#E f#.     t#i f#.     t#iE#t,E#f.
+  E#t  .jffD##f  .jffD##f      i##j   :#G     GK E#t t##f   E#t  f#E.  t#E :#G     GK  :#G     GK E#WEE##Wt
+  E#t .fLLLD##L .fLLLD##L     i##t     ;#L   LW. E#t  :K#E: E#t   t#K: t#E  ;#L   LW.   ;#L   LW. E##Ei;;;;.
+  E#t     ;W#i      ;W#i     t##t       t#f f#:  E#KDDDD###iE#t    ;#W,t#E   t#f f#:     t#f f#:  E#DWWt
+  E#t    j#E.      j#E.     t##i         f#D#;   E#f,t#Wi,,,E#t     :K#D#E    f#D#;       f#D#;   E#t f#K;
+  E#t  .D#f      .D#f      j##;           G#t    E#t  ;#W:  E#t      .E##E     G#t         G#t    E#Dfff##E,
   tf,  KW,       KW,      :##,             t     DWi   ,KK: ..         G#E      t           t     jLLLLLLLLL;
-       G.        G.       ,W,                                           fE                                   
-                          ::                                             ,                                             
+       G.        G.       ,W,                                           fE
+                          ::                                             ,
 EOF
     echo -e "${endColour}"
     if [[ "$HARDMODE" == true ]]; then
@@ -182,7 +206,7 @@ print_usage() {
     echo -e "  --hardmode, -H   Unlock the gauntlet. Boss fight. Epic certificate."
     echo -e "  --list, -l       Dump supported OS names (not exhaustive, we're lazy)."
     echo
-    echo -e "${darkgrayColour}Satire only. Your distro does not define your worth or identity. Well maybe it does a little bit.${endColour}"
+    echo -e "${darkgrayColour}Satire only. Your distro does not define your worth or identity. Well maybe it does a little bit. Penalized for uppercase and spaces.${endColour}"
 }
 
 print_distro_list() {
@@ -224,7 +248,7 @@ parse_args() {
 confirm_or_quit() {
     local prompt="Enter the gauntlet anyway? (y/n): "
     [[ "$HARDMODE" == true ]] && prompt="HARDMODE waivers your dignity. Proceed? (y/n): "
-    local confirm
+    local confirm=""
     read -r -p "$(echo -e "${yellowColour}${prompt}${endColour}")" confirm
     if [[ ! "$confirm" =~ ^([yY]|yes|YES|Yes)$ ]]; then
         echo -e "${redColour}You folded like a default-deny firewall with port 3389 open.${endColour}"
@@ -234,53 +258,53 @@ confirm_or_quit() {
 }
 
 bonus_interrogation() {
-    local shell_choice editor_choice sudo_habit
+    local shell_choice="" editor_choice="" sudo_habit=""
 
     echo -e "${violetColour}─── BONUS INTERROGATION (the algorithm is watching) ───${endColour}"
     read -r -p "$(echo -e "${cyanColour}Primary shell? (bash/zsh/fish/powershell/idk): ${endColour}")" shell_choice
     shell_choice="${shell_choice,,}"
 
     case "$shell_choice" in
-        zsh) adjust_score 15; add_achievement "OhLawdHeCominWithThePlugins"
-            echo -e "${limeColour}Zsh. +15. Your .zshrc is 900 lines. We know.${endColour}" ;;
-        fish) adjust_score 5; add_achievement "FriendlyButConfused"
+        zsh) adjust_score 150; add_achievement "OhLawdHeCominWithThePlugins"
+            echo -e "${limeColour}Zsh. +150. Your .zshrc is 900 lines. We know.${endColour}" ;;
+        fish) adjust_score 50; add_achievement "FriendlyButConfused"
             echo -e "${lightcyanColour}Fish? Bold. POSIX lawyers crying.${endColour}" ;;
-        bash) adjust_score 10; add_achievement "OldReliableTrauma"
+        bash) adjust_score 100; add_achievement "OldReliableTrauma"
             echo -e "${greenColour}Bash. Classic. Aliases for aliases.${endColour}" ;;
         powershell|pwsh) adjust_score -40; add_achievement "Get-Noob -Force"
             echo -e "${redColour}PowerShell on Linux?! -40.${endColour}" ;;
-        *) adjust_score -5; add_achievement "Shell? What Shell?"
-            echo -e "${darkgrayColour}Unknown shell. Kali hostname energy.${endColour}" ;;
+        *) adjust_score -2000; add_achievement "Shell? What Shell?"
+            echo -e "${redColour}-2000. Unknown shell. Kali hostname energy. Suspicious. Judged anyway.${endColour}" ;;
     esac
 
     read -r -p "$(echo -e "${cyanColour}Editor? (vim/nvim/emacs/nano/code/cursor/notepad): ${endColour}")" editor_choice
     editor_choice="${editor_choice,,}"
 
     case "$editor_choice" in
-        vim|nvim|vi) adjust_score 25; add_achievement "CannotExitVimSince2009"
-            echo -e "${springColour}Vim gang. +25. 'It's modal' unprovoked.${endColour}" ;;
-        emacs) adjust_score 30; add_achievement "OperatingSystemDisguisedAsEditor"
-            echo -e "${magentaColour}Emacs. +30. Mail client included. Trauma included.${endColour}" ;;
-        nano) adjust_score -15; add_achievement "CtrlOCtrlXAndPray"
-            echo -e "${yellowColour}Nano. -15. Honest. Judged anyway.${endColour}" ;;
-        code|codium|cursor) adjust_score 10; add_achievement "AIIsMyCopilotAndMyCopium"
-            echo -e "${lightblueColour}Modern IDE. +10. Bleeding edge copium.${endColour}" ;;
-        visualstudio|vscode|code-oss) adjust_score -5; add_achievement "VisualStudioIsTheBestEditor"
-            echo -e "${blueColour}VS Code. -5. Theme collection detected.${endColour}" ;;
-        notepad|notepad++) adjust_score 20; add_achievement "EditsConfigWithNotepad"
-            echo -e "${coralColour}Notepad?! +20. Hard mode human. Respect.${endColour}" ;;
-        mousepad|mousepad++) adjust_score 10; add_achievement "MousepadIsTheBestEditor"
-            echo -e "${coralColour}Mousepad. +10. Old school stubborn.${endColour}" ;;
-        *) adjust_score -10; add_achievement "MysteryEditor"
-            echo -e "${coralColour}Unknown editor. -10. Still judged.${endColour}" ;;
+        vim|nvim|vi) adjust_score 2500; add_achievement "CannotExitVimSince2009"
+            echo -e "${goldColour}+2500. Super Bonus Unlocked. Vim gang. Its modal unprovoked. You are a coding god.${endColour}" ;;
+        emacs) adjust_score 3000; add_achievement "OperatingSystemDisguisedAsEditor"
+            echo -e "${goldColour}+3000. Super Bonus Unlocked. Emacs. Mail client included. Trauma included. You are a coding god.${endColour}" ;;
+        nano) adjust_score -150; add_achievement "CtrlOCtrlXAndPray"
+            echo -e "${yellowColour}-150. Nano. Honest. Judged anyway.${endColour}" ;;
+        code|codium|cursor) adjust_score 1000; add_achievement "AIIsMyCopilotAndMyCopium"
+            echo -e "${goldColour}+1000. Bonus Unlocked. Modern IDE. Bleeding edge copium. You are a coding god.${endColour}" ;;
+        visualstudio|vscode|code-oss) adjust_score -50; add_achievement "VisualStudioIsTheBestEditor"
+            echo -e "${redColour}-50. VS Code. Theme collection detected. You are a text editor god. Judged anyway.${endColour}" ;;
+        notepad|notepad++) adjust_score 200; add_achievement "EditsConfigWithNotepad"
+            echo -e "${coralColour}+200. Notepad?! Hard mode human. Respect. You are a text editor god.${endColour}" ;;
+        mousepad|mousepad++) adjust_score 1000; add_achievement "MousepadIsTheBestEditor"
+            echo -e "${coralColour}+1000. Bonus Unlocked. Mousepad. Old school stubborn. You are a text editor god.${endColour}" ;;
+        *) adjust_score -1000; add_achievement "MysteryEditor"
+            echo -e "${redColour}-1000. Unknown editor. Still judged. Suspicious.${endColour}" ;;
     esac
 
     read -r -p "$(echo -e "${cyanColour}Run unknown scripts with sudo? (yes/no/sometimes): ${endColour}")" sudo_habit
     sudo_habit="${sudo_habit,,}"
 
     case "$sudo_habit" in
-        yes|y|always|daily) adjust_score -50; add_achievement "curlPipeBashSpeedrunAny%"
-            echo -e "${redColour}SUDO EVERYTHING?! -50. CVE with a hostname.${endColour}" ;;
+        yes|y|always|daily) adjust_score -500; add_achievement "curlPipeBashSpeedrunAny%"
+            echo -e "${redColour}SUDO EVERYTHING?! -500. CVE with a hostname.${endColour}" ;;
         sometimes|maybe|idk) adjust_score -20; add_achievement "TrustMeBroInstaller"
             echo -e "${orangeColour}Sometimes?! -20. Works on my machine.${endColour}" ;;
         no|n|never) adjust_score 20; add_achievement "LeastPrivilegeLegend"
@@ -290,7 +314,8 @@ bonus_interrogation() {
 }
 
 hardmode_interrogation() {
-    local curl_bash hostname_kali dotfiles prod_lab read_source terminals incident
+    local curl_bash="" hostname_kali="" dotfiles="" prod_lab="" read_source="" terminals="" incident=""
+    local note_taking_app="" best_language_to_use=""
 
     echo -e "${redColour}╔══════════════════════════════════════════════════════════════╗${endColour}"
     echo -e "${redColour}║           HARDMODE GAUNTLET — ANSWER OR PERISH               ║${endColour}"
@@ -300,8 +325,8 @@ hardmode_interrogation() {
     read -r -p "$(echo -e "${hotpinkColour}Ever run: curl something | bash ? (yes/no/once): ${endColour}")" curl_bash
     curl_bash="${curl_bash,,}"
     case "$curl_bash" in
-        yes|y|always) adjust_score -100; add_achievement "PipeToBashFinalBoss"
-            echo -e "${redColour}-100. Your machine trusts strangers. Bold.${endColour}" ;;
+        yes|y|always) adjust_score -1000; add_achievement "PipeToBashFinalBoss"
+            echo -e "${redColour}-1000. Your machine trusts strangers. Bold.${endColour}" ;;
         once|one|1) adjust_score -40; add_achievement "JustTheOnceCopium"
             echo -e "${orangeColour}-40. 'Just once' is how malware says hello.${endColour}" ;;
         *) adjust_score 25; add_achievement "ReadsBeforePiping"
@@ -311,10 +336,10 @@ hardmode_interrogation() {
     read -r -p "$(echo -e "${hotpinkColour}Hostname still 'kali' on a Kali box? (yes/no/idk): ${endColour}")" hostname_kali
     hostname_kali="${hostname_kali,,}"
     case "$hostname_kali" in
-        yes|y) adjust_score -35; add_achievement "DefaultHostnameWarrior"
-            echo -e "${redColour}-35. Coffee shop broadcast mode.${endColour}" ;;
+        yes|y) adjust_score -350; add_achievement "DefaultHostnameWarrior"
+            echo -e "${redColour}-350. Coffee shop broadcast mode.${endColour}" ;;
         idk|maybe) adjust_score -15; add_achievement "ForgotOwnHostname"
-            echo -e "${yellowColour}-15. Don't know your hostname? Sus.${endColour}" ;;
+            echo -e "${redColour}-15. Don't know your hostname? Sus.${endColour}" ;;
         *) adjust_score 15; add_achievement "RenamedLikeAnAdult"
             echo -e "${greenColour}+15. You changed it. Growth.${endColour}" ;;
     esac
@@ -332,7 +357,7 @@ hardmode_interrogation() {
             echo -e "${whiteColour}+5. Small dotfiles. Zen or lazy?${endColour}" ;;
     esac
 
-    read -r -p "$(echo -e "${hotpinkColour}Said 'it's just a lab' in production? (yes/no/i AM prod): ${endColour}")" prod_lab
+    read -r -p "$(echo -e "${hotpinkColour}Said it is just a lab in production? (yes/no/i AM prod): ${endColour}")" prod_lab
     prod_lab="${prod_lab,,}"
     case "$prod_lab" in
         yes|y|definitely) adjust_score -80; add_achievement "LabInProdSpeedrun"
@@ -349,41 +374,189 @@ hardmode_interrogation() {
         always|yes) adjust_score 35; add_achievement "ActuallyReadsCode"
             echo -e "${springColour}+35. Paranoia justified.${endColour}" ;;
         sometimes|maybe) adjust_score 0; add_achievement "TrustButVerifySometimes"
-            echo -e "${yellowColour}0. Schrödinger's security.${endColour}" ;;
-        *) adjust_score -45; add_achievement "YOLOExecutionPolicy"
-            echo -e "${redColour}-45. lolno. Classic.${endColour}" ;;
+            echo -e "${yellowColour}0. Schrödinger's security. Not penalized for honesty.${endColour}" ;;
+        lolno|no|n|never) adjust_score -450; add_achievement "YOLOExecutionPolicy"
+            echo -e "${redColour}-450. YOLO Execution Policy. Classic.${endColour}" ;;
+        *) adjust_score -450; add_achievement "YOLOExecutionPolicy"
+            echo -e "${redColour}-450. Other reason not to read source. Suspicious. Judged anyway.${endColour}" ;;
     esac
 
     read -r -p "$(echo -e "${hotpinkColour}Idle terminal tabs/windows? (0-1 / 2-5 / 6-20 / my WM IS terminals): ${endColour}")" terminals
     terminals="${terminals,,}"
     case "$terminals" in
         *wm*|*is*terminal*) adjust_score 50; add_achievement "TerminalNative"
-            echo -e "${goldColour}+50. Your WM IS terminals. Ascended.${endColour}" ;;
-        *6*|*20*|6-20) adjust_score 25; add_achievement "TabHoarderSupreme"
-            echo -e "${violetColour}+25. Six plus tabs. tmux cries.${endColour}" ;;
-        *2*|*5*|2-5) adjust_score 10; add_achievement "NormalHumanTabs"
-            echo -e "${blueColour}+10. Respectable multitasking.${endColour}" ;;
-        *) adjust_score -5; add_achievement "SingleTerminalMinimalist"
-            echo -e "${darkgrayColour}-5. One terminal. Simple. Sus.${endColour}" ;;
+            echo -e "${greenColour}+50. Your WM IS terminals. Ascended.${endColour}" ;;
+        *21*|21) adjust_score -500; add_achievement "TabclickingAddict"
+            echo -e "${redColour}-500. Seek professional help. Sus. Slow down junior. Judged anyway.${endColour}" ;;
+        *20*|20) adjust_score -400; add_achievement "TabclickingAddict"
+            echo -e "${redColour}-400. Seek professional help. Sus. Slow down junior. Judged anyway.${endColour}" ;;
+        *19*|19) adjust_score -300; add_achievement "TabclickingAddict"
+            echo -e "${redColour}-300. Seek professional help. Sus. Slow down junior. Judged anyway.${endColour}" ;;
+        *18*|18) adjust_score -200; add_achievement "TabclickingAddict"
+            echo -e "${redColour}-200. Seek professional help. Sus. Slow down junior. Judged anyway.${endColour}" ;;
+        *17*|17) adjust_score -100; add_achievement "TabclickingAddict"
+            echo -e "${redColour}-100. Seek professional help. Sus. Slow down junior. Judged anyway.${endColour}" ;;
+        *16*|16) adjust_score 0; add_achievement "TabclickingAddict"
+            echo -e "${yellowColour}0. Seek professional help. Sus. Slow down junior. Acceptable.${endColour}" ;;
+        *15*|15) adjust_score 100; add_achievement "TabclickingAddict"
+            echo -e "${redColour}+100. Seek professional help. Sus. Slow down junior. Acceptable.${endColour}" ;;
+        *14*|14) adjust_score 200; add_achievement "TabclickingAddict"
+            echo -e "${redColour}+200. Seek professional help. Sus. Slow down junior. Acceptable.${endColour}" ;;
+        *13*|13) adjust_score 300; add_achievement "TabclickingAddict"
+            echo -e "${redColour}+300. Seek professional help. Sus. Slow down junior. Acceptable.${endColour}" ;;
+        *12*|12) adjust_score 1100; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}1100 Twelve terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *11*|11) adjust_score 1000; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}1000 Eleven terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *10*|10) adjust_score 900; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}900 Ten terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *9*|9) adjust_score 800; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}800 Nine terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *8*|8) adjust_score 700; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}700 Eight terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *7*|7) adjust_score 600; add_achievement "TabHoarderSupreme_extremesauce"
+            echo -e "${redColour}600 Seven terminals. You are a multitasking god extremesauce.${endColour}" ;;
+        *6*|6) adjust_score 500; add_achievement "TabHoarderSupreme"
+            echo -e "${goldColour}+500. Six plus tabs. tmux cries.${endColour}" ;;
+        *5*|5) adjust_score 300; add_achievement "TerminalMinimalist"
+            echo -e "${greenColour}+300. Five terminals. You are on your way to becoming a multitasking god.${endColour}" ;;
+        *4*|4) adjust_score 200; add_achievement "TerminalMinimalist"
+            echo -e "${greenColour}+200. Four terminals. You are on your way to becoming a multitasking god.${endColour}" ;;
+        *3*|3) adjust_score 100; add_achievement "TerminalMinimalist"
+            echo -e "${greenColour}+100. Three terminals. You are on your way to becoming a multitasking god.${endColour}" ;;
+        *1*|1) adjust_score -1000; add_achievement "TerminalMinimalist"
+            echo -e "${redColour}-1000. One terminal. Simple. Sus. Normie alert. Judged anyway.${endColour}" ;;
+        *2*|2) adjust_score 0; add_achievement "NormalHumanTabs"
+            echo -e "${yellowColour}0. Respectable multitasking. You are a normal human.${endColour}" ;;
+        *) adjust_score -500; add_achievement "SingleTerminalMinimalist"
+            echo -e "${darkgrayColour}-500. One terminal. Simple. Sus. Normie alert. Judged anyway.${endColour}" ;;
     esac
 
-    read -r -p "$(echo -e "${hotpinkColour}tmux or screen? (tmux/screen/neither/both): ${endColour}")" incident
+    read -r -p "$(echo -e "${hotpinkColour}Do you use a multiplexer, or highly customizable terminal emulator? (tmux, terminator, konsole, alacritty, kitty, xterm, screen, both.): ${endColour}")" incident
     incident="${incident,,}"
     case "$incident" in
-        tmux) adjust_score 20; add_achievement "TmuxGangRiseUp"
-            echo -e "${greenColour}+20. tmux. Sessions persist. So does trauma.${endColour}" ;;
-        screen) adjust_score 15; add_achievement "ScreenFossil"
-            echo -e "${cyanColour}+15. screen. Retro. Respect.${endColour}" ;;
-        both) adjust_score 30; add_achievement "MultiplexedChaos"
-            echo -e "${limeColour}+30. Both?! Terminal inception.${endColour}" ;;
-        *) adjust_score -10; add_achievement "NoSessionPersistence"
-            echo -e "${darkgrayColour}-10. No multiplexer. Live dangerously.${endColour}" ;;
+        tmux) adjust_score 2000; add_achievement "TmuxGangRiseUp"
+            echo -e "${goldColour}+2000. Super Bonus Unlocked. tmux. Sessions persist. So does trauma. You are a terminal god + Ricing + Hacking God.${endColour}" ;;
+        screen) adjust_score -1500; add_achievement "ScreenFossil"
+            echo -e "${redColour}-1500. screen. Retro. Respect. Sus. Judged anyway.${endColour}" ;;
+        terminator) adjust_score 100; add_achievement "TerminatorGangRiseUp"
+            echo -e "${greenColour}+100. Bonus Unlocked. terminator. Sessions persist. So does trauma. You are a terminal god.${endColour}" ;;
+        konsole) adjust_score 1000; add_achievement "KonsoleGangRiseUp"
+            echo -e "${greenColour}+100. Bonus Unlocked. konsole. Sessions persist. So does trauma. You are a terminal god.${endColour}" ;;
+        alacritty) adjust_score 2000; add_achievement "AlacrittyGangRiseUp"
+            echo -e "${goldColour}+2000. Bonus Unlocked.(Ricing God) alacritty. Sessions persist. So does trauma. You are a terminal + Ricing God.${endColour}" ;;
+        kitty) adjust_score 2000; add_achievement "KittyGangRiseUp"
+            echo -e "${goldColour}+2000. Bonus Unlocked.(Ricing God + Ghost h@x0r God) kitty. Sessions persist. So does trauma. You are a terminal + Ricing + Ghost h@x0r God.${endColour}" ;;
+        xterm) adjust_score 1000; add_achievement "XtermGangRiseUp"
+            echo -e "${greenColour}+1000. Bonus Unlocked. xterm. Sessions persist. So does trauma. You are a ghost h@x0r god.${endColour}" ;;
+        hyperland) adjust_score 2000; add_achievement "HyperlandGangRiseUp"
+            echo -e "${goldColour}+2000. Bonus Unlocked. hyperland. Sessions persist. So does trauma. You are a terminal god + Ricing God.${endColour}" ;;
+        all*|both*|always*|yes*|y*) adjust_score 1000; add_achievement "AllTerminalGods"
+            echo -e "${greenColour}+1000. Suspicious, but you are a still a terminal god.${endColour}" ;;
+        no*|never*|n*|what*|none*|0*) adjust_score -1000; add_achievement "AllTerminalGodsRising"
+            echo -e "${redColour}-1000. No multiplexer. Live dangerously. Suspicious. Judged anyway.${endColour}" ;;
+        *) adjust_score -1000; add_achievement "NoSessionPersistence"
+            echo -e "${redColour}-1000. No multiplexer. Live dangerously. Suspicious. Judged anyway.${endColour}" ;;
+    esac
+
+    read -r -p "$(echo -e "${hotpinkColour}What note taking app do you use? IDEs and text editors are not allowed. (obsidian/notion/tiddlywiki/cherrytree/other): ${endColour}")" note_taking_app
+    note_taking_app="${note_taking_app,,}"
+    case "$note_taking_app" in
+        obsidian) adjust_score 2000; add_achievement "ObsidianGangRiseUp"
+            echo -e "${goldColour}+2000. Super Bonus Unlocked. obsidian. Obsidian is the best note taking app ever created. You are a note taking god.${endColour}" ;;
+        notion) adjust_score 1000; add_achievement "NotionFossil"
+            echo -e "${goldColour}+1000. Bonus Unlocked. notion. Notion is the best note taking app. You are a note taking god.${endColour}" ;;
+        tiddlywiki) adjust_score 50; add_achievement "MultiplexedChaos"
+            echo -e "${limeColour}+50. tiddlywiki. Tiddlywiki is the best note taking app.${endColour}" ;;
+        cherrytree) adjust_score 50; add_achievement "CherryTreeGangRiseUp"
+            echo -e "${greenColour}+50. cherrytree. Cherrytree is the best note taking app. Gives you the side eye.${endColour}" ;;
+        evernote) adjust_score 50; add_achievement "EvernoteGangRiseUp"
+            echo -e "${greenColour}+50. evernote. Evernote is acceptable. Gives you the side eye.${endColour}" ;;
+        other) adjust_score -1000; add_achievement "NoSessionPersistence"
+            echo -e "${redColour}-1000. Other note taking app. Might be a text editor or a note taking app. Judged anyway.${endColour}" ;;
+        *) adjust_score -1000; add_achievement "NoSessionPersistence"
+            echo -e "${redColour}-1000. Other note taking app. Might be a text editor or a note taking app. Judged anyway.${endColour}" ;;
+    esac
+    read -r -p "$(echo -e "${hotpinkColour}Do you know a language? If so name it.${endColour}")" best_language_to_use
+    best_language_to_use="${best_language_to_use,,}"
+    case "$best_language_to_use" in
+        none) adjust_score -2000; add_achievement "NoobInDenial"
+            echo -e "${redColour}-2000. No language. Not too late to learn. Still judging you.${endColour}" ;;
+        no) adjust_score -2000; add_achievement "AngryNoob"
+            echo -e "${redColour}-2000. No language. Take a nap. Anger management is required. Still judging you.${endColour}" ;;
+        awk) adjust_score +200; add_achievement "AwkGangRiseUp"
+            echo -e "${greenColour}+200. Bonus Unlocked. Not really a language, but awk can be very complex and useful. You are a coding god.${endColour}" ;;
+        sed) adjust_score +100; add_achievement "SedGangRiseUp"
+            echo -e "${greenColour}+100. Sorry, sed is not a language. You are still a coding god.${endColour}" ;;
+        python) adjust_score +1000; add_achievement "PythonGangRiseUp"
+            echo -e "${greenColour}+1000. Bonus Unlocked. Python is everywhere. Python is the best language to use. You are a coding god.${endColour}" ;;
+        bash) adjust_score +1000; add_achievement "BashFossil"
+                echo -e "${goldColour}+1000. Bonus Unlocked. Bash is the best language to use for scripting. You are a coding god.${endColour}" ;;
+        perl) adjust_score +1000; add_achievement "MultiplexedChaos"
+                echo -e "${goldColour}+1000. Bonus Unlocked. Original gangsters. Perl is the best language to use for scripting. You are a coding god.${endColour}" ;;
+        ruby) adjust_score +100; add_achievement "MultiplexedChaos"
+                echo -e "${greenColour}+100. ruby. Ruby is the best language to use.${endColour}" ;;
+        c,clang,gcc,g++,gdb) adjust_score +10000; add_achievement "CPlusPlusLang GangRiseUp"
+            echo -e "${goldColour}+10000. SuperBonus Unlocked. Original gangsters. You are a coding god.${endColour}" ;;
+        c++,cplus,g++) adjust_score +10000; add_achievement "CPlusPlusLang GangRiseUp"
+            echo -e "${goldColour}+10000. Super Bonus Unlocked. C++ is the best language to use. You are a coding god.${endColour}" ;;
+        c#,csharp) adjust_score +100; add_achievement "C# GangRiseUp"
+            echo -e "${greenColour}+100. Developed by Microsoft. You are still a coding god.${endColour}" ;;
+        java) adjust_score +100; add_achievement "JavaLang GangRiseUp"
+            echo -e "${greenColour}+100. Java is taught in schools, but you are still a coding god.${endColour}" ;;
+        javascript) adjust_score +100; add_achievement "JavaScriptLang GangRiseUp"
+            echo -e "${greenColour}+100. Not really a language, but you are still a coding god.${endColour}" ;;
+        typescript) adjust_score +100; add_achievement "TypeScriptLang GangRiseUp"
+            echo -e "${greenColour}+100. Everything was built in Typescript. You are a coding god.${endColour}" ;;
+        go,golang) adjust_score +1000; add_achievement "GoLang GangRiseUp"
+            echo -e "${goldColour}+1000. Go is the best language to use for backend development. You are a coding god. Bonus Unlocked.${endColour}" ;;
+        rust) adjust_score +1000; add_achievement "RustLang GangRiseUp"
+            echo -e "${goldColour}+1000. On the bleeding edge of programming. You are a coding god. Bonus Unlocked.${endColour}" ;;
+        haskell) adjust_score +1000; add_achievement "HaskellLang GangRiseUp"
+            echo -e "${goldColour}+1000. Math is hard. You are a coding god. Bonus Unlocked.${endColour}" ;;
+        scala) adjust_score +100; add_achievement "Scala GangRiseUp"
+            echo -e "${greenColour}+100. Scala is the best language to use. You are a coding god.${endColour}" ;;
+        dart) adjust_score +100; add_achievement "DartLang GangRiseUp"
+            echo -e "${greenColour}+10000. Dart is the best language to use. You are a god.${endColour}" ;;
+        elixir) adjust_score +100; add_achievement "Elixir GangRiseUp"
+            echo -e "${greenColour}+1000. Elixir is used for AI development. You are a coding god.${endColour}" ;;
+        erlang) adjust_score +100; add_achievement "Erlang GangRiseUp"
+            echo -e "${greenColour}-100. Erlang is for AI development. You are a coding god.${endColour}" ;;
+        ocaml) adjust_score +100; add_achievement "OCaml GangRiseUp"
+            echo -e "${greenColour}-100. OCaml is for AI development. You are a coding god.${endColour}" ;;
+        prolog) adjust_score +100; add_achievement "Prolog GangRiseUp"
+            echo -e "${greenColour}+100. Prolog is used for AI development. You are a coding god.${endColour}" ;;
+        scheme) adjust_score +100; add_achievement "Scheme GangRiseUp"
+            echo -e "${greenColour}+100. Scheme is the best language to use. You are a coding god.${endColour}" ;;
+        lisp) adjust_score +100; add_achievement "Lisp GangRiseUp"
+            echo -e "${greenColour}+100. Lisp is the best language to use. You are a coding god.${endColour}" ;;
+        clojure) adjust_score +100; add_achievement "Clojure GangRiseUp"
+            echo -e "${greenColour}+100. Clojure is the best language to use. You are a coding god.${endColour}" ;;
+        elvish) adjust_score +100; add_achievement "Elvish GangRiseUp"
+            echo -e "${greenColour}+100. Elvish is the best language to use. You are a coding god.${endColour}" ;;
+        nix) adjust_score +100; add_achievement "Nix GangRiseUp"
+            echo -e "${greenColour}+100. Nix is the best language to use. You are a coding god.${endColour}" ;;
+        haskell) adjust_score +1000; add_achievement "Haskell GangRiseUp"
+            echo -e "${goldColour}+1000. Bonus Unlocked. Haskell is the best language to use. You are a coding god.${endColour}" ;;
+        scala) adjust_score +100; add_achievement "Scala GangRiseUp"
+            echo -e "${greenColour}+100. Scala is the best language to use. You are a coding god. Bonus Unlocked.${endColour}" ;;
+        lua) adjust_score +1000; add_achievement "Lua GangRiseUp"
+            echo -e "${goldColour}+1000. Bonus Unlocked. You are nmap script writer.${endColour}" ;;
+        kotlin) adjust_score +100; add_achievement "Kotlin GangRiseUp"
+            echo -e "${greenColour}+100. Kotlin is the best language to use. You are a android developer.${endColour}" ;;
+        assembly) adjust_score +10000; add_achievement "Assembly GangRiseUp"
+            echo -e "${goldColour}+10000. Super Bonus unlocked. You are a coding god. We are not worthy.${endColour}" ;;
+        spanish|french|german|italian|portuguese|russian|turkish|japanese|chinese|korean|indonesian|malay|thai|vietnamese|菲律宾语|印度尼西亚语|马来语|泰语|越南语) adjust_score -1000; add_achievement "MultilingualandConfused"
+            echo -e "${redColour}-1000. We are talking about programming languages here wise guy. Suspicious. Judged anyway.${endColour}" ;;
+        *) adjust_score -1000; add_achievement "OtherLanguage"
+            echo -e "${redColour}-1000. Other language. Might be a text editor. Might be spanish. Suspicious. Judged anyway.${endColour}" ;;
     esac
     echo
 }
 
+
 hardmode_boss_fight() {
-    local answer roll boss_hp=3 player_hit=0
+    local answer="" roll=0 boss_hp=3 player_hit=0
 
     echo -e "${magentaColour}╔══════════════════════════════════════════════════════════════╗${endColour}"
     echo -e "${magentaColour}║  BOSS FIGHT: THE ARCH WIKI GUARDIAN (d20 roll: $(roll_d20))      ║${endColour}"
@@ -395,13 +568,15 @@ hardmode_boss_fight() {
     roll=$((RANDOM % 3))
     case "$roll" in
         0)
-            read -r -p "$(echo -e "${goldColour}Guardian: Type exactly: I USE ARCH BTW ${endColour}")" answer
+            read -r -p "$(echo -e "${goldColour}Summoning ArchWiki Guardian: Type exactly: I USE ARCH BTW ${endColour}")" answer
             if [[ "$answer" == "I USE ARCH BTW" ]]; then
                 player_hit=3; add_achievement "ArchWikiGuardianDefeated"
-                echo -e "${limeColour}CRITICAL HIT. Guardian disintegrates into wiki edits.${endColour}"
+                adjust_score 1000; add_achievement "ArchWikiGuardianDefeated"
+                echo -e "${limeColour}ArchWiki Guardian defeated. +1000 bonus 1337.${endColour}"
             else
-                adjust_score -30; add_achievement "FailedArchRitual"
-                echo -e "${redColour}Wrong incantation. -30. Guardian posts a sticky thread about you.${endColour}"
+                adjust_score -300000; add_achievement "FailedArchRitual"
+                echo -e "${redColour}Wrong incantation. -300,000 penalty. You died. Git gud noob.${endColour}"
+                exit 0
             fi
             ;;
         1)
@@ -437,33 +612,44 @@ hardmode_boss_fight() {
     echo
 }
 
+cert_row() {
+    local text="$1"
+    local width="${2:-66}"
+    if ((${#text} > width)); then
+        text="${text:0:$((width - 3))}..."
+    fi
+    printf "    ║%-${width}s║\n" "$text"
+}
+
 print_epic_certificate() {
     local stamp=$((RANDOM % 9000 + 1000))
+    local width=66
+    local border
+    border=$(printf '═%.0s' {1..66})
+
     echo
     echo -e "${goldColour}"
-    cat <<EOF
-    ╔══════════════════════════════════════════════════════════════════╗
-    ║                                                                  ║
-    ║     CERTIFICATE OF DUBIOUS 1337N355                              ║
-    ║     ─────────────────────────────────                            ║
-    ║     This document certifies that the bearer                      ║
-    ║     survived HARDMODE and still ran this script.                 ║
-    ║                                                                  ║
-    ║     Final Score : ${LEET_SCORE}                                           ║
-    ║     Final Rank  : ${RANK}                  ║
-    ║     OS Judged   : ${OS_INPUT}                                      ║
-    ║     Stamp #     : ${stamp}                                            ║
-    ║                                                                  ║
-    ║     Not valid in: court, HR, prod, or reality.                   ║
-    ║                                                                  ║
-    ╚══════════════════════════════════════════════════════════════════╝
-EOF
+    printf "    ╔%s╗\n" "$border"
+    cert_row "" "$width"
+    cert_row "     CERTIFICATE OF DUBIOUS 1337N355" "$width"
+    cert_row "     ─────────────────────────────────" "$width"
+    cert_row "     This document certifies that the bearer" "$width"
+    cert_row "     survived HARDMODE and still ran this script." "$width"
+    cert_row "" "$width"
+    cert_row "     Final Score : ${LEET_SCORE}" "$width"
+    cert_row "     Final Rank  : ${RANK}" "$width"
+    cert_row "     OS Judged   : ${OS_INPUT}" "$width"
+    cert_row "     Stamp #     : ${stamp}" "$width"
+    cert_row "" "$width"
+    cert_row "     Not valid in: court, HR, prod, or reality." "$width"
+    cert_row "" "$width"
+    printf "    ╚%s╝\n" "$border"
     echo -e "${endColour}"
     type_cringe "Signed: The Algorithm (unverified)" "$violetColour" 0.025
     echo
 }
 
-set_rank_from_score() {
+update_rank() {
     if (( LEET_SCORE >= 1000 )); then
         RANK="Transcendent /etc/motd Entity"
     elif (( LEET_SCORE >= 500 )); then
@@ -492,7 +678,7 @@ print_verdict_sheet() {
     local color="$2"
     local d20
     d20="$(roll_d20)"
-    set_rank_from_score
+    update_rank
 
     echo
     echo -e "${goldColour}╔══════════════════════════════════════════════════════════════╗${endColour}"
@@ -664,7 +850,7 @@ judge_os() {
     esac
 }
 
-# ── Main ──────────────────────────────────────────────────────────────────────
+# --- Main ---
 parse_args "$@"
 
 if [[ -z "$OS_INPUT" ]]; then
@@ -683,7 +869,9 @@ confirm_or_quit
 dramatic_pause "Consulting ancient forum posts"
 dramatic_pause "Cross-referencing Arch Wiki elitism"
 dramatic_pause "Calculating undeserved superiority"
-[[ "$HARDMODE" == true ]] && dramatic_pause "Summoning the Hardmode Council"
+if [[ "$HARDMODE" == true ]]; then
+    dramatic_pause "Summoning the Hardmode Council"
+fi
 
 judge_os "$OS_LOWER"
 
@@ -695,9 +883,9 @@ if [[ "$HARDMODE" == true ]]; then
     hardmode_boss_fight
 fi
 
-set_rank_from_score
+update_rank
 
-echo -e "${goldColour}─── FINAL ADJUSTED RANK ───${endColour}"
+echo -e "${goldColour}--- FINAL ADJUSTED RANK ---${endColour}"
 echo -e "  Final 1337 Score : ${limeColour}${LEET_SCORE}${endColour}"
 echo -e "  Final Rank       : ${hotpinkColour}${RANK}${endColour}"
 echo -e "  Achievements     : ${purpleColour}${#ACHIEVEMENTS[@]}${endColour}"
